@@ -30,10 +30,10 @@ Para tornar o sistema mais justo e focar no bem-estar, foi incluída uma prefer�
 Para evitar que o sistema trave processando bilhões de combinações, o algoritmo monitora o `custo_atual` da escala. Se esse valor se igualar ou ultrapassar o `melhor_custo` já encontrado nas iterações anteriores, o ramo de busca é imediatamente descartado (poda).Isso reduz drasticamente o tempo computacional.
 
 ## 👥 Equipe Desenvolvedora
-Fernanda Andrade
-Hugo Faria 
-Luiz Carvalho 
-Marcos Euzébio 
+Fernanda Andrade,
+Hugo Faria,
+Luiz Carvalho, 
+Marcos Euzébio, 
 Nicole Bertolino 
 
 ## 🚀 Como Executar
